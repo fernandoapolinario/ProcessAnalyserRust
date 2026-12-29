@@ -1,0 +1,21 @@
+# Saída de compilação
+target/
+
+# Configurações locais de editores
+.vs/
+.idea/
+.vscode/
+
+# Configurações locais do Claude Code
+.claude/settings.local.json
+
+# Logs e temporários
+*.log
+*.tmp
+*.etl
+*.dmp
+*.pdb
+
+# Arquivos do Windows
+Thumbs.db
+Desktop.ini
